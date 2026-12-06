@@ -57,8 +57,13 @@ After that follow the below steps to activate it.
 
 
 
-Every bit helps me grind harder and keep this bot stacking bags! 😁😁
----
+-----
+
+<p align="center">
+  Made with ❤️ by <a href="https://github.com/rmn27july">rmn27july</a><br>
+  If you found this helpful, consider giving it a ⭐!
+</p>
+-----
 
 # 🪪 License
 MIT © 2026
