@@ -52,6 +52,8 @@ After that follow the below steps to activate it.
 
 # Screenshots
 !<img width="748" height="596" alt="image" src="https://github.com/user-attachments/assets/69b4682e-3127-4269-8ce9-1f5f8f8b5bdc" />
+!<img width="1032" height="710" alt="image" src="https://github.com/user-attachments/assets/53732ba5-3334-4239-8043-2a7345bd24b9" />
+
 
 
 
