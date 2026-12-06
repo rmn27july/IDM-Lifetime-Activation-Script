@@ -52,9 +52,7 @@ After that follow the below steps to activate it.
 
 # Screenshots
 
-# Buy me a coffee ☕
-Love the bot? Wanna fuel more WAGMI vibes? Drop some crypto love to keep the charts lit! 🙌
-- **UPI(India Only)**:
+
 
 Every bit helps me grind harder and keep this bot stacking bags! 😁😁
 ---
